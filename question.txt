@@ -1,0 +1,4 @@
+Q: Vilket land är Alfred Nobel ifrån?
+Sverige;Norge;Finland;Island
+Q: Vilken färg har apelsiner
+Orange;Blå;Röd;Gul
